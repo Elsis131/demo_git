@@ -1,3 +1,4 @@
+#sofi
 from objeto import Impresora
 
 def mostrar_menu():
@@ -9,7 +10,8 @@ def mostrar_menu():
     print("5. Ver estado de la impresora")
     print("6. Cambiar tipo de tinta (color o B/N)")
     print("0. Salir")
-
+    print("10. Salir")
+    
 def main():
     impresora = Impresora("HP", "DeskJet 2700", 10)
 
@@ -40,7 +42,7 @@ def main():
             break
         else:
             print("Opción inválida.")
-
+#lu
 if __name__ == "__main__":
     main()
 
